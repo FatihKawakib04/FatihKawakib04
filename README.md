@@ -22,7 +22,7 @@
 
 - 🎓 **Education**: Graduated from **IPB University** - **D4 Software Engineering Technology** (*Teknologi Rekayasa Perangkat Lunak*) | **GPA: 3.80 / 4.00**
 - 🔭 **Current Focus**: System Analysis, Software Testing (Black Box & UAT), Relational Database Architecture & Fullstack Development
-- 💼 **Experience**: Former Fullstack & System Analyst Intern at **BRMP Biogen** (Balai Besar Perakitan dan Modernisasi Bioteknologi)
+- 💼 **Experience**: Former Fullstack & System Analyst Intern at **BRMP Biogen** (Balai Besar Perakitan dan Modernisasi Bioteknologi dan Sumber Daya Genetik Pertanian)
 - 🏆 **Achievements**: 1st Winner of UI/UX Competition GETEKSI 2024, 1st Winner INVFEST Mobile Apps 2023
 - 💬 **Ask me about**: UML / BPMN Modeling, Database Schemas (MySQL/PostgreSQL), RESTful APIs, UAT, and Fullstack Web
 - 📫 **Contact me**: [LinkedIn](https://linkedin.com/in/fatih-kawakib-kartono) • [Email](mailto:kwkbkartono@gmail.com) • [WhatsApp](https://wa.me/6282114818279)
