@@ -1,9 +1,10 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=200&section=header&text=Hi%20there,%20I'm%20Fatih%20Kawakib%20👋&fontSize=38&animation=fadeIn&fontColor=ffffff" width="100%" />
 
-  <h3>🎓 Software Engineering Technology Graduate @ IPB University | System Analyst & Fullstack Engineer</h3>
+  <h3>🎓 Software Engineering Technology Graduate @ IPB University | Data/ML Engineer & Fullstack Developer</h3>
 
   <p>
+    <a href="https://kawakib.ai.id"><img src="https://img.shields.io/badge/Portfolio-4D97F2?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio of Fatih Kawakib Kartono" /></a>
     <a href="https://linkedin.com/in/fatih-kawakib-kartono"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:kwkbkartono@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://wa.me/6282114818279"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
